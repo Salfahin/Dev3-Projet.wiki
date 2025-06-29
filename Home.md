@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 [HENRARD Quentin] | [Salfahin] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US]  
+[WILLEMS Julien] | [pseudo] | [Lien US] | [Lien US]  
 
 
 ## Description du projet
