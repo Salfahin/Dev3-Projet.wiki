@@ -15,55 +15,90 @@
 
 # 1. Description du Client
 
- 
-## 1.1 Présentation du client 
+## 1.1 Présentation du client
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+> [notamment son domaine d'activité, son entreprise, etc... ]
+
+Le client est un étudiant d'une vingtaine d'années ami avec l'un des contributeurs de ce  projet. Son domaine d'études est impertinent avec le projet mais il est important de noter qu'il a de solides notions en composants d'ordinateurs ainsi qu'en leur assemblage. L'un des membres de sa famille pratique ce métier couramment donc le client est immergé depuis ses plus jeunes ânées dans le domaine.
+
+Il est fréquent que le client parcoure des sites d'achats de configurations pré-faites d'ordinateurs mais aussi de composants. Il est donc parfaitement au courant de ce qui se fait de mieux dans le secteur.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
 
+Les interactions avec le client se feront à hauteur d'une fois par semaine minimum. Le plus souvent, l'avancée du projet lui sera transmis via des petits messages familiers.
+
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
+> *[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]*
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
-
+| Date  | Eléments discutés                                                                                                                                                                                                | Feedback du client          |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| 03/06 | Présentation de l'idée globale du projet et de son fonctionnement. Il a relevé la ressemblance avec une borne de fast-food.<br/>Il a assuré qu'il était également enclin à nous fournir quelques US éventuelles. | Très motivé par le concept. |
+|       |                                                                                                                                                                                                                  |                             |
+|       |                                                                                                                                                                                                                  |                             |
 
 # 2. Description du Projet
 
 ## 2.1 Contexte
 
-## 2.2. Description du besoin 
+## 2.2. Description du besoin
 
-_[claire et complète + comment il se débrouille actuellement]_
+> _[claire et complète + comment il se débrouille actuellement]_
 
-## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+## 2.3. Solution imaginée avec le client
 
-## 2.5. Contraintes 
+> _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+Le client imagine un site qui fonctionnera exactement comme la borne de commande d'un fast-food.
+
+L'idée serait qu'il y ait plusieurs pages distinctes :
+
+- Achat de tours ;
+
+- Setups complets ;
+
+- Périphériques ;
+
+- Câbles ;
+
+- ...
+
+Cependant, dans un premier temps, l'achat de la page de tours sera la priorité absolue.  Elle impliquera déjà beaucoup d'éléments et de mise en place car une tour ne peut pas avoir n'importe quels composants et tous les composants ne sont pas compatibles entre eux.
+
+## 2.4. Objectif / valeur ajoutée du projet pour le client
+
+> _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+
+
+
+## 2.5. Contraintes
+
+> _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+
+Le client n'a pas émis de demande particulière concernant les technologies employées. Étant donné qu'il s'agit d'un projet académique, il n'y a pas non plus de contrainte budgétaire particulière mais il paraît évident que des centaines d'euros ne seront pas injectés dans le développement.
+
+Les seuls dépenses que nous envisageons est la location d'un nom de domaine ainsi que d'un site internet pour héberger le produit final.
 
 ## 2.6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
-## 2.7. Objectifs long terme de ce projet 
+> _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+## 2.7. Objectifs long terme de ce projet
+
+> _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+
+Le projet ne sera pas maintenu sur du long terme. Une fois son évaluation par les enseignants réalisée, il ne sera plus mis à jour ou développé par les contributeurs et son repository sera probablement archivé.
+
+Les différents locations effectuées concernant son hébergement et sa mise en ligne seront révoqués.
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+> _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
 
+Comme indiqué auparavant, l'ergonomie du site sera très fortement inspirée d'une interface de commande de burgers sur une borne dans un fast-food.
+
+Cela offre l'avantage que l'interface sera familière pour les éventuels utilisateurs et facile d'utilisation.
