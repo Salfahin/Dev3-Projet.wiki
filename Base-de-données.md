@@ -6,7 +6,7 @@
 ```
 ## 1. Les données dans la base de données
 
-<img width="1297" height="627" alt="image" src="https://github.com/user-attachments/assets/6ad2aa1b-3a82-483f-9c95-66207b29caac" />
+<img width="1470" height="798" alt="image" src="https://github.com/user-attachments/assets/7171738e-5c15-4676-845c-96a1d2a2151d" />
 
 ## 2. Enregistrement de données
 
