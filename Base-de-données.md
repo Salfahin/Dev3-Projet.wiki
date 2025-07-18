@@ -6,9 +6,7 @@
 ```
 ## 1. Les données dans la base de données
 
-Voici dans un premier temps un brouillon de la structure de la base de données :
-
-<img width="1839" height="696" alt="image" src="https://github.com/user-attachments/assets/c36240cd-2fff-42e2-974a-4bfb093cc8da" />
+<img width="1297" height="627" alt="image" src="https://github.com/user-attachments/assets/6ad2aa1b-3a82-483f-9c95-66207b29caac" />
 
 ## 2. Enregistrement de données
 
