@@ -1,4 +1,5 @@
-# 0. Lien de la vidéo de présentation du projet 
+# 0. Lien de la vidéo de présentation du projet
+
 _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
@@ -13,7 +14,7 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
-## Global 
+## Global
 
 ## Etudiant 1
 
@@ -33,25 +34,24 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-## Temps consacré au projet 
+## Temps consacré au projet
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
-|---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
-| ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| Type de tâche  | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 |
+| -------------- | ---------- | ---------- | ---------- | ---------- |
+| Formation      | xxh        |            |            |            |
+| Analyse US     | xxh        |            |            |            |
+| Réunion        | xxh        |            |            |            |
+| Backend        | xxh        |            |            |            |
+| Backend DB     | xxh        |            |            |            |
+| Backend API    | ...        | ...        |            |            |
+| Frontend       |            |            |            |            |
+| Rédaction wiki |            |            |            |            |
+| ...            |            |            |            |            |
+| **Total**      | **xxxh**   | **xxxh**   |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
 
 # Bilans individuels
 

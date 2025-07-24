@@ -1,4 +1,5 @@
 # Résumé coaching 6.a
+
 ```diff
 + Le groupe a pu mettre en ligne l'application développée dans son état actuel.
 + Le groupe peut expliquer ce qu'il a dû faire pour héberger et déployer, et justifier les choix. 
@@ -22,5 +23,3 @@
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
 ## 4. Automatisation (CI/CD)
-
-

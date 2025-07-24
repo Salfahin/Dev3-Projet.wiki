@@ -1,4 +1,5 @@
-# Résumé coaching 3 
+# Résumé coaching 3
+
 ```diff
 + Le groupe montre en démo que backend et frontend choisis sont installés et fonctionnent (au moins les bases).
 + Idéalement le groupe peut également faire le lien pour accéder à la base de données choisie.
@@ -12,20 +13,126 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+> Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
+> [Diagramme de classes] 
+> [Explication textuelle du diagramme de classes]
 
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+> [Schémas EA / Relationnel de la DB]
+> [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+La base données a actuellement cette structure-ci :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-40-04-image.png)
+
+### Partie "parts"
+
+#### parts
+
+Cette table-ci comprend toutes les pièces présentes sur le catalogue du site.
+
+| Colonne             | Description                                                                                                                               |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `part_id`           | L'identifiant unique de la pièce                                                                                                          |
+| `part_type`         | Le type de la pièce, représenté par un nombre unique. (Voir table `parts_types` pour retrouver quel nombre équivaut à quel type de pièce) |
+| `part_price`        | Le prix d'achat de la pièce                                                                                                               |
+| `part_manufacturer` | Le nom du fabricant de la pièce                                                                                                           |
+| `part_name`         | Le nom de la pièce                                                                                                                        |
+
+Illustration :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-51-41-image.png)
+
+#### parts_types
+
+Cette table s'occupe d'indiquer le numéro représentant chaque type de pièce.  
+
+| Colonne      | Description                             |
+| ------------ | --------------------------------------- |
+| `part_type`  | Le numéro indiquant le type d'une pièce |
+| `part_label` | Le type d'une pièce en français         |
+
+Illustration :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-53-01-image.png)
+
+#### parts_specifications
+
+Cette table contient, pour chaque pièce du catalogue, toutes ses spécifications.
+
+| Colonne                    | Description                                    |
+| -------------------------- | ---------------------------------------------- |
+| `part_id`                  | L'identifiant unique de la pièce concernée     |
+| `part_specification`       | La spécification relative à la pièce concernée |
+| `part_specification_value` | La "valeur" de la spécification de la pièce    |
+
+Illustration :
+
+![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-56-42-image.png)
+
+#### compatibilities
+
+Cette table a pour rôle d'expliciter toutes les règles de compatibilité entre différentes pièces.
+
+| Colonne       | Description                                                              |
+| ------------- | ------------------------------------------------------------------------ |
+| `rule_id`     | L'identifiant unique de la règle                                         |
+| `part_type_A` | Le type de la pièce A concernée par la règle                             |
+| `property_A`  | La propriété (ou spécification) de la pièce A qui est sujette à la règle |
+| `value_A`     | La valeur de la propriété de la pièce A                                  |
+| `part_type_B` | Le type de la pièce B concernée par la règle                             |
+| `property_B`  | La propriété (ou spécification) de la pièce B qui est sujette à la règle |
+| `value_B`     | La valeur de la propriété de la pièce B                                  |
+
+Illustration :
+
+> Rajouter une illustration une fois que la table aura au moins trois lignes de contenu
+
+Explication :
+
+| `rule_id` | `part_type_A`       | `property_A`        | `value_A`       | `part_type_B`                     | `property_B`        | `value_B`       |
+| --------- | ------------------- | ------------------- | --------------- | --------------------------------- | ------------------- | --------------- |
+| 1         | Les **carte-mères** | ayant un **socket** | de type **AM4** | sont compatibles avec les **CPU** | ayant un **socket** | de type **AM4** |
+
+### Partie "configurations"
+
+#### configurations
+
+Cette table se contente de lister l'ensemble des configurations prè-faites du catalogue du site ainsi que leur nom.
+
+> Note pour ici : On va probablement rajouter d'autres colonnes comme une colonne pour le prix ou encore l'auteur.
+
+| Colonne       | Description                              |
+| ------------- | ---------------------------------------- |
+| `config_id`   | L'identifiant unique de la configuration |
+| `config_name` | Le nom de la configuration               |
+
+Illustration :
+
+> Rajouter une illustration une fois que la table aura au moins trois lignes de contenu
+
+#### configurations_parts
+
+Cette table référence, pour chaque configuration, les pièces qu'elle utilise.
+
+| Colonne          | Description                                          |
+| ---------------- | ---------------------------------------------------- |
+| `config_id`      | L'identifiant unique de la configuration             |
+| `config_part_id` | L'identifiant unique d'une des pièce qu'elle utilise |
+
+Illustration :
+
+> Rajouter une illustration une fois que la table aura au moins trois lignes de contenu
+
+### Partie "users"
+
+> Si on compte ajouter des comptes utilisateurs, il faudra documenter ici
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
@@ -35,9 +142,8 @@
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+> [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
+> [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]

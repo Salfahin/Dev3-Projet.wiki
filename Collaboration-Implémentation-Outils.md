@@ -1,4 +1,5 @@
 # Résumé coaching 6.b
+
 ```diff
 ORGANISATION DU GROUPE [A COMPLETER CI-DESSOUS]
 + Le groupe présente sur le wiki la manière dont le groupe s'organise : planification des échanges et rencontres, déroulement et timing des réunions et séances de travail, outils de communication utilisés, …
@@ -52,7 +53,6 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 # 3. Outils utilisés
 
-
 ## 3.1 Gestionnaire de tâches
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
@@ -68,7 +68,6 @@ _[IDE, extensions, test, etc...]_
 ## 3.5 Autres outils
 
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
-
 
 # 4. Qualité du code
 

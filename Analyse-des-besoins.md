@@ -47,8 +47,6 @@ Les interactions avec le client se feront à hauteur d'une fois par semaine mini
 
 > _[claire et complète + comment il se débrouille actuellement]_
 
-
-
 ## 2.3. Solution imaginée avec le client
 
 > _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
@@ -73,8 +71,6 @@ Cependant, dans un premier temps, l'achat de la page de tours sera la priorité 
 
 > _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
 
-
-
 ## 2.5. Contraintes
 
 > _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
@@ -85,7 +81,15 @@ Les seuls dépenses que nous envisageons est la location d'un nom de domaine ain
 
 ## 2.6. Alternatives existantes
 
-> _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+> _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]
+
+La principale alternative existante à considérer est [PCPartPicker](https://pcpartpicker.com/). Il s'agit d'un site web très pratique pour y faire une configuration d'ordinateur qui prend en compte tout ce qui est compatibilités de composants entre eux etc. C'est un outil très puissant, très connu, qui a aussi un catalogue gigantesque de pièces.
+
+Bien entendu, notre projet étant avant tout là à des fins académiques, non n'avons pas pour ambition de battre PPP, mais nous nous inspirons grandement de ses outils ainsi que de son panel de composants pour notre site web.
+
+La majeure distinction qu'il y aura entre notre projet et PPP est le fait que lorsque le client arrivera sur la page principale de notre site, il sera vraiment accueilli par des configurations pré-faites et simples à naviguer, donc il pourra directement en commander une toute faite et la modifier à sa guise, tandis que PPP met plutôt l'accent sur son outil qui permet de faire une configuration de zéro.
+
+Un avantage de notre approche est que pour quelqu'un ne s'y connaissant que très peu en montage d'ordinateurs en tours, il pourra partir d'une configuration déjà faite, d'une base finalement, là où PPP a tendance à juste tendance à nous mettre à disposition un "atelier", un squelette, sur lequel on vient faire soi-même une configuration de a à z, ce qui peut s'avérer compliqué pour quelqu'un qui commence et ne sait pas du tout comment se lancer et par quoi commencer.
 
 ## 2.7. Objectifs long terme de ce projet
 
