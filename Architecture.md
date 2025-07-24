@@ -29,7 +29,7 @@
 
 La base données a actuellement cette structure-ci :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-40-04-image.png)
+<img width="1098" height="766" alt="image" src="https://github.com/user-attachments/assets/7fa1fcd0-3d90-48d6-97c3-e8460c3bc0a8" />
 
 ### Partie "parts"
 
@@ -47,7 +47,7 @@ Cette table-ci comprend toutes les pièces présentes sur le catalogue du site.
 
 Illustration :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-51-41-image.png)
+<img width="926" height="136" alt="image" src="https://github.com/user-attachments/assets/c2481543-2fc6-4c0d-b1c9-dea186e78970" />
 
 #### parts_types
 
@@ -60,7 +60,7 @@ Cette table s'occupe d'indiquer le numéro représentant chaque type de pièce.
 
 Illustration :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-53-01-image.png)
+<img width="371" height="135" alt="image" src="https://github.com/user-attachments/assets/6d7037d3-1f31-43e8-8407-66ffb19a8ff8" />
 
 #### parts_specifications
 
@@ -74,7 +74,7 @@ Cette table contient, pour chaque pièce du catalogue, toutes ses spécification
 
 Illustration :
 
-![](/home/he202415/.var/app/com.github.marktext.marktext/config/marktext/images/2025-07-24-16-56-42-image.png)
+<img width="653" height="137" alt="image" src="https://github.com/user-attachments/assets/18eef289-a51d-45da-8897-04738c0711c9" />
 
 #### compatibilities
 
