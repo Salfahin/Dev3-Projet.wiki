@@ -14,7 +14,7 @@
 + Le groupe utilise un outil adéquat dédié pour tester son API lors du développement
 ```
 
-Disclaimer : Un outil d'intelligence artificielle a été utilisé pour la rédaction de cette page dans le but de gagner du temps.
+Un outil d'[intelligence artificielle](chatgpt.com) a été utilisé dans la rédaction de cette page. Il donné la structure globale de celle-ci et effectué des exemples de requête mais le reste a bien été fait mail.
 
 ## 1. Choix de conception pour l'API
 
