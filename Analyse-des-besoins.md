@@ -33,11 +33,11 @@ Les interactions avec le client se feront à hauteur d'une fois par semaine mini
 
 > *[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]*
 
-| Date  | Eléments discutés                                                                                                                                                                                                | Feedback du client          |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| 03/06 | Présentation de l'idée globale du projet et de son fonctionnement. Il a relevé la ressemblance avec une borne de fast-food.<br/>Il a assuré qu'il était également enclin à nous fournir quelques US éventuelles. | Très motivé par le concept. |
-|       |                                                                                                                                                                                                                  |                             |
-|       |                                                                                                                                                                                                                  |                             |
+| Date       | Eléments discutés                                                                                                                                                                                                                              | Feedback du client             |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| 2025-06-03 | Présentation de l'idée globale du projet et de son fonctionnement. Il a relevé la ressemblance avec une borne de fast-food.<br/>Il a assuré qu'il était également enclin à nous fournir quelques US éventuelles.                               | Très motivé par le concept.    |
+| 2025-08-02 | Quelques brouillons et schémas ont été montrés au client. Il a donné son avis et éclairci ses attentes.                                                                                                                                        | Positif                        |
+| 2025-08-21 | Démonstration à distance de l'état d'avancement du projet. Le client était positif et content de ce qui a été mis en place. Il a demandé à ce que le lien du site lui soit envoyé une fois le déploiement effectué pour le tester de son côté. | Positif et impatient de tester |
 
 # 2. Description du Projet
 
@@ -46,6 +46,14 @@ Les interactions avec le client se feront à hauteur d'une fois par semaine mini
 ## 2.2. Description du besoin
 
 > _[claire et complète + comment il se débrouille actuellement]_
+
+En tout transparence, le client n'a pas forcément besoin du projet que nous avons réalisé. S'agissant d'un projet à des fins d'apprentissage pour ceux qui y contribuent, le client est avant tout là dans un rôle "fictif" et a donc émis des besoins et feedbacks qui peuvent ne pas du tout être réalistes avec la demande du marché.
+
+Cependant, voici les besoins énoncés par le client :
+
+- Facilité d'utilisation du site → Le service doit être facile et familier, pas besoin de réinventer la route ;
+
+- Éviter un site trop technique et de niche → Il faut vraiment mettre sur l'accent sur le fait que n'importe qui puisse facilement se retrouver sur le site et tirer son compte, il faut éviter qu'il s'agisse d'un site qui s'adresse uniquement à une niche très spécifique donc se passer de vocabulaire trop technique et vulgariser un maximum.
 
 ## 2.3. Solution imaginée avec le client
 
