@@ -23,31 +23,40 @@ INDIVIDUEL
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+Il y a des try-catch aux endroits clés du code mais aucun test unitaire n'a été réalisé sur ce projet.
+
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-  ]
+> [A indiquer :
+> 
+> - l'outil de test
+> 
+> - le nombre de test, 
+> 
+> - le code coverage
+> 
+> - la méthodologie pour le choix des valeurs d'input, 
+> 
+> - les tableaux input/output utilisés pour construire les tests 
+> 
+> - si possible la couverture des tests concernés.  
+> 
+> - Le lien vers le code des tests en question
+> 
+> - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
+>   ]
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
-[Idem]
+> [Idem]
 
 Les tests d'API ont été réalisés par Bruno mais aussi par l'utilisation régulière du frontend.
 
 ## 2.3 Tests end-to-end : Bilan
 
-[Idem] 
+> [Idem] 
 
 # 3. Rapport de test et interprétation
 
@@ -55,14 +64,10 @@ Les tests d'API ont été réalisés par Bruno mais aussi par l'utilisation rég
 
 ## 4.1 Etudiant 1
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
-
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+> _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+> 
+> _[Lien vers le code de test produit par l'étudiant]_
+> 
+> _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
 ## 4.2 Etudiant 2
-
-## 4.3 Etudiant 3
-
-## 4.4 Etudiant 4

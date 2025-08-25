@@ -4,7 +4,7 @@
 
 | Nom             | Pseudo Github  | US personnelle décrite | US personelle implémentée                                                           |
 | --------------- | -------------- | ---------------------- | ----------------------------------------------------------------------------------- |
-| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109)                                                                           |
+| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109) |
 | WILLEMS Julien  | jwillems202415 | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646781) |
 
 ## Description du projet
@@ -29,7 +29,6 @@ Le client de ce projet sera un ami d'un des membres de l'équipe. Celui-ci est u
 
 <img width="1202" height="1372" alt="image" src="https://github.com/user-attachments/assets/32f98f53-07a8-4d44-ae73-40a2638f78f9" />
 <img width="1426" height="1072" alt="image" src="https://github.com/user-attachments/assets/fb4f4768-d904-4c4a-9907-1daf854ea92e" />
-
 
 ## Technologies choisies
 
