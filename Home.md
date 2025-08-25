@@ -47,8 +47,6 @@ Le client de ce projet sera un ami d'un des membres de l'équipe. Celui-ci est u
 
 [Accès au site du projet](http://188.166.28.93:8080)
 
-> Ajouter ici le lien du site une fois mis en ligne.
-
 ## Liens vers les outils
 
 > Ajouter les différents liens
