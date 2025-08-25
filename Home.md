@@ -4,7 +4,7 @@
 
 | Nom             | Pseudo Github  | US personnelle décrite | US personelle implémentée                                                           |
 | --------------- | -------------- | ---------------------- | ----------------------------------------------------------------------------------- |
-| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US]                                                                           |
+| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109)                                                                           |
 | WILLEMS Julien  | jwillems202415 | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646781) |
 
 ## Description du projet
