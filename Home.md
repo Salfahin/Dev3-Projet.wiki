@@ -45,7 +45,7 @@ Le client de ce projet sera un ami d'un des membres de l'équipe. Celui-ci est u
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](http://188.166.28.93:8080)
 
 > Ajouter ici le lien du site une fois mis en ligne.
 
