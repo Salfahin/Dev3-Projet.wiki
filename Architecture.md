@@ -254,3 +254,15 @@ Frontend
 ## 3.2 Apparence
 
 > [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+
+La page d'accueil :
+<img width="1867" height="1088" alt="image" src="https://github.com/user-attachments/assets/e3290faa-ddd7-4d66-8283-0fcdf5b87c0c" />
+
+Une page parmi d'autres pour achat de composants :
+<img width="1867" height="1088" alt="image" src="https://github.com/user-attachments/assets/8fd17e7e-17aa-418f-92ff-7a072cdba22c" />
+
+La page du panier d'achat :
+<img width="1867" height="1088" alt="image" src="https://github.com/user-attachments/assets/0d2320f4-fea2-475b-9d11-acd311c4f25c" />
+
+La page pour soumettre des produits sur le site :
+<img width="1867" height="1088" alt="image" src="https://github.com/user-attachments/assets/e368781d-4718-4600-8b67-b8e77b2165a9" />
