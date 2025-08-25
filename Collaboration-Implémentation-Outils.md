@@ -71,4 +71,4 @@ _[Quels autres outils ont été utilisés?  Pourquoi?]_
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_https://url_to_fill

@@ -43,6 +43,8 @@ INDIVIDUEL
 
 [Idem]
 
+Les tests d'API ont été réalisés par Bruno mais aussi par l'utilisation régulière du frontend.
+
 ## 2.3 Tests end-to-end : Bilan
 
 [Idem] 

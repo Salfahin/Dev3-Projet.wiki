@@ -15,6 +15,34 @@
 
 > Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend
 
+```
+Backend
+├── dist
+│   ├── index.js
+│   ├── lib
+│   │   └── supabaseClient.js
+│   ├── queries
+│   │   └── fetchParts.js
+│   └── types
+│       └── part.js
+├── pnpm-lock.yaml
+├── src
+│   ├── index.ts
+│   ├── lib
+│   │   └── supabaseClient.ts
+│   ├── queries
+│   │   ├── fetchConfigs.ts
+│   │   ├── fetchLatest.ts
+│   │   ├── fetchParts.ts
+│   │   ├── FetchSpecs.ts
+│   │   └── README.md
+│   └── types
+│       ├── configuration.ts
+│       ├── part.ts
+│       └── product.ts
+└── tsconfig.json
+```
+
 ## 1.2 Diagramme de classes UML
 
 > [Diagramme de classes] 
@@ -142,7 +170,86 @@ Illustration :
 
 ## 3.1 Organisation du code
 
-> [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+> [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]\
+
+```
+Frontend
+├── build
+│   ├── asset-manifest.json
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   ├── manifest.json
+│   ├── robots.txt
+│   └── static
+│       ├── css
+│       │   ├── main.71a5d2d8.css
+│       │   └── main.71a5d2d8.css.map
+│       └── js
+│           ├── main.0f1e0870.js
+│           ├── main.0f1e0870.js.LICENSE.txt
+│           └── main.0f1e0870.js.map
+├── package.json
+├── pnpm-lock.yaml
+├── postcss.config.js
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   ├── manifest.json
+│   └── robots.txt
+├── README.md
+├── src
+│   ├── App.js
+│   ├── components
+│   │   ├── home_page
+│   │   │   ├── HomeSections.jsx
+│   │   │   ├── LatestConfigurationsGrid.jsx
+│   │   │   ├── LatestPartsGrid.tsx
+│   │   │   └── LatestSection.tsx
+│   │   ├── Navbar.jsx
+│   │   ├── parts_pages
+│   │   │   └── PartGrid.jsx
+│   │   ├── README.md
+│   │   └── Submission_Page
+│   │       ├── Configurations_Tab
+│   │       │   ├── ConfigForm.jsx
+│   │       │   ├── ConfigPartsForm.jsx
+│   │       │   └── ConfigSubmissionForm.jsx
+│   │       ├── Parts_Tab
+│   │       │   ├── PartForm.jsx
+│   │       │   ├── PartSpecificationsForm.jsx
+│   │       │   └── PartSubmissionForm.jsx
+│   │       └── SubmissionForm.jsx
+│   ├── Global.css
+│   ├── index.css
+│   ├── index.js
+│   ├── pages
+│   │   ├── AboutPage.jsx
+│   │   ├── basket.jsx
+│   │   ├── CaseFans.jsx
+│   │   ├── Cases.jsx
+│   │   ├── Checkout.jsx
+│   │   ├── Configurations.jsx
+│   │   ├── Coolers.jsx
+│   │   ├── Disks.jsx
+│   │   ├── HomePage.jsx
+│   │   ├── Memory.jsx
+│   │   ├── Motherboard.jsx
+│   │   ├── Others.jsx
+│   │   ├── PowerSupplies.jsx
+│   │   ├── ProcessorPage.jsx
+│   │   ├── ProfilePage.jsx
+│   │   ├── Submission.jsx
+│   │   └── VideoCards.jsx
+│   └── types
+│       ├── Configurations.jsx
+│       ├── Parts.jsx
+│       └── README.md
+└── tailwind.config.js
+```
 
 ## 3.2 Apparence
 

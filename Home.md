@@ -2,10 +2,10 @@
 
 ## Membres du groupe
 
-| Nom             | Pseudo Github  | US personnelle décrite | US personelle implémentée |
-| --------------- | -------------- | ---------------------- | ------------------------- |
-| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US]                 |
-| WILLEMS Julien  | jwillems202415 | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646781)                 |
+| Nom             | Pseudo Github  | US personnelle décrite | US personelle implémentée                                                           |
+| --------------- | -------------- | ---------------------- | ----------------------------------------------------------------------------------- |
+| HENRARD Quentin | Salfahin       | [Lien US]              | [Lien US]                                                                           |
+| WILLEMS Julien  | jwillems202415 | [Lien US]              | [Lien US](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646781) |
 
 ## Description du projet
 
@@ -33,11 +33,12 @@ Le client de ce projet sera un ami d'un des membres de l'équipe. Celui-ci est u
 
 ### Frontend
 
-- <u>NextJS</u> : Basé sur React (avec lequel nous avons quelques notions)
+- React
 
 ### Backend
 
-- <u>Supabase</u> : Particulièrement intéressant dans notre cas étant donné sa nature tout-en-un. Des éléments comme les requêtes, l'API, la base données, etc. seront directement intégrés à Supabase, nous facilitant la tâche. Le fait que ce soit une alternative libre (FOSS) a également joué en sa faveur.
+- Supabase en base de données ;
+- ExpressJS comme API.
 
 ## Site du projet
 

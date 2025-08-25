@@ -24,21 +24,29 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
+> [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder :
+> 
+> - Le code,
+> 
+> - la DB
+> 
+> - et le serveur. ]
 
-- Le code, 
-- la DB
-- et le serveur. ]
+Les biens à protéger sont la base de données contenant non seulement les produits du site mais aussi le serveur, qui lui contient un fichier .env qui permet à l'API d'écrire et lire la base de données.
+
+Le code est quant à lui ouvert au public sur le repository.
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-
-- quelles menaces risquent de l'impacter, 
-- avec quelle probabilité 
-- et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
+> [Pour chaque élément, indiquez : 
+> 
+> - quelles menaces risquent de l'impacter,
+> 
+> - avec quelle probabilité
+> 
+> - et quel impact de l'attaque qui résulterait de cette menace.
+> 
+> Classez ces menaces en fonction du risque.]
 
 ## 1.3 Contre-mesures
 
