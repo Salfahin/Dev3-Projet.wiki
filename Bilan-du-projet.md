@@ -5,6 +5,10 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 # 1. Bilan de la web app réalisée
 
 _[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous sommes arrivé a un stade du projet ou les principales fonctionnalités ont été implémentées. Le site n'est clairement pas fini et beaucoup de travail peut encore lui être apporté pour le parfaire et pour rajouter des fonctionnalités supplémentaires.
+Nous nous sommes efforcés de respecter les phases bien qu'il soit par moment compliqué de toujours rester dans les clous, surtouts dans le cadre d'une seconde sessions.
+Le client et nous même éprouvons une satisfaction globale quant a l'avancement actuel du site. Nous trouvons que, bien qu'améliorable, il s'agit d'une version fonctionnelle et agréable a prendre en main du projet.
+La principale chose a finir d'implémenter serait la gestion des comptes.
 
 _[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
@@ -17,6 +21,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 ## Global
 
 ## Etudiant 1
+
 
 ## Etudiant 2
 
