@@ -8,7 +8,7 @@
 
 ## 1. Les données dans la base de données
 
-<img width="1470" height="798" alt="image" src="https://github.com/user-attachments/assets/7171738e-5c15-4676-845c-96a1d2a2151d" />
+<img width="1562" height="981" alt="image" src="https://github.com/user-attachments/assets/3ea1ee03-8610-480c-84eb-75b1d5bb5419" />
 
 ## 2. Enregistrement de données
 
