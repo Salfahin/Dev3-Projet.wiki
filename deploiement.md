@@ -14,18 +14,49 @@
 
 > [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-Nous comptions initialement utiliser un VPS et tout faire à la main. Nous sommes arrivés jusqu'à l'étape où il fallait activer du HTTPS et acheter un nom de domaine. L'API fonctionnait ainsi que le frontend mais que en HTTP  via une adresse IP statique.
+Un serveur VPS a été loué afin d'héberger notre site web chez le fournisseur DigitalOcean. OVHcloud ou encore HETZNER avaient été envisagés, or ce premier était en rupture de stock tandis que le second était très invasif en terme de demande de soumission d'informations personnelles et bancaires.
 
-Un autre problème rencontré est que le VPS que nous avions pris manquait de RAM malgré ses 4GB. Effectivement, notre projet est actuellement fait de sorte à ce que le repository soit téléchargé sur le serveur, le .env injecté dans le backend et enfin une commande `docker compose up` lance le tout en faisant un build. Or, le frontend plantait constamment à sa construction du manque de ressources.
+Le service ne dispose malheureusement pas encore de nom de domaine ou de connexion chiffrée par manque d'expertise.
 
-Nous avons envisagé d'avoir recours à des services qui facilitent ce genre de déploiement, comme Render, Vercel, Fly.io. Plusieurs d'entre eux ont été testés mais il y en a beaucoup qui ont posé de sérieurs problèmes de fiabilité et qui surtout nous demandaient des informations personnelles ainsi que bancaires donc nous (par nous j'entends ici Julien Willems) avons estimé que ça devenait vraiment limite pour un projet qui dans un mois serait à la poubelle et purement à des fins académiques.
+Les spécifications du serveur sont les suivantes :
+
+```text
+❯ fastfetch
+        _,met$$$$$gg.          main@debian-s-1vcpu-512mb-10gb-ams3-01
+     ,g$$$$$$$$$$$$$$$P.       --------------------------------------
+   ,g$$P""       """Y$$.".     OS: Debian GNU/Linux 12 (bookworm) x86_64
+  ,$$P'              `$$$.     Host: Droplet (20171212)
+',$$P       ,ggs.     `$$b:    Kernel: Linux 6.1.0-26-amd64
+`d$$'     ,$P"'   .    $$$     Uptime: 6 hours, 49 mins
+ $$P      d$'     ,    $$P     Packages: 462 (dpkg)
+ $$:      $$.   -    ,d$$'     Shell: bash 5.2.15
+ $$;      Y$b._   _,d$P'       Display (QEMU Monitor): 1024x768 @ 75 Hz in 13"
+ Y$$.    `.`"Y$$$$P"'          Terminal: /dev/pts/0
+ `$$b      "-.__               CPU: DO-Regular @ 2.49 GHz
+  `Y$$b                        GPU: RedHat Virtio 1.0 GPU
+   `Y$$.                       Memory: 398.67 MiB / 960.70 MiB (41%)
+     `$$b.                     Swap: 62.51 MiB / 3.00 GiB (2%)
+       `Y$$b.                  Disk (/): 8.06 GiB / 9.68 GiB (83%) - ext4
+         `"Y$b._               Local IP (eth0): 188.166.38.93/18
+             `""""             Locale: C.UTF-8
+```
+
+**Backend**
+
+L'API est disponible à l'adresse IP suivante : [http://188.166.38.93:3001/](http://188.166.38.93:3001).
+
+**Frontend**
+
+Le frontend est quant à lui disponible à l'adresse : [http://188.166.38.93:8080/](http://188.166.38.93:8080).
 
 ## 3. Technique de déploiement
 
-> [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+> [Schéma + explication de la méthodologie de déploiement du code sur le serveur. Quand le code est-il déployé/mis à jour? Quelles sont les étapes? Les outils utilisés? Avez-vous mis de l'automatisation en place? ]
 
 Une infrastructure Docker est mise en place pour le déploiement. Il y a un Dockerfile pour le frontend et backend, et à la source du projet, un docker-compose qu'il suffit d'exécuter pour lancer le projet.
 
+Le serveur puise en fait ses fichiers avec un git pull sur le repository et déssert la branche main. Petite note pour le frontend : Un répertoire build/ s'y trouve et est simplement désservi par le serveur plutôt que d'être construit par lui-même. En effet, nous avions tenté de faire en sorte que le serveur construise de A à Z le backend ainsi que le frontend, or son manque de ressources ne nous a pas permi de le faire.
+
 ## 4. Automatisation (CI/CD)
 
-Aucun automatisation n'a été mise en place, il faut faire un git clone. Cependant, des GitHub Actions pourraient être mises en place.
+Aucune automatisation n'a été mise en place, il faut faire un git clone. Cependant, des GitHub Actions pourraient être mises en place.
