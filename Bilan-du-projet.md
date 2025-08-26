@@ -1,6 +1,8 @@
 # 0. Lien de la vidéo de présentation du projet
 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+_[La vidéo doit être déposée dans votre canal d'équipe Teams]_ 
+
+Lien de la vidéo(https://ephec.sharepoint.com/sites/DevIII-Etudiants2025-L05-juin/_layouts/15/stream.aspx?id=%2Fsites%2FDevIII-Etudiants2025-L05-juin%2FDocuments%20partages%2FL05-juin%2Fvideo_presentation_projet%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E58186824-6d69-496e-9d66-dfdba8138444)
 
 # 1. Bilan de la web app réalisée
 
