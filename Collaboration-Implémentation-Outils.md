@@ -47,9 +47,13 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
+Notre groupe était organisé autour de deux axes. le GitHub Project afin d'organiser le travail et le discord afin de pouvoir faire des réunions et centraliser les ressources. Nous faisions réunion 2-3 fois par semaines afin de mettre des deadlines courtes et réalisables et afin de ne pas perdre le fil du projet.
+
 # 2. Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+
+Bonne ambiance dans le groupe, nous avons l'habitude de travailler ensemble et cela c'est très bien passé.
 
 # 3. Outils utilisés
 
@@ -57,13 +61,21 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
+Nous l'avons majoritairement utiliser comme planificateur de travail. Nous allions dedans, regardions les priorités et ce qu'il restait a faire. Nous nous répartissions les taches et puis nous mettions une deadline courte pour voir l'avancement et si des changements devaient être faits.
+
 ## 3.2 Gestionnaire de temps
 
+Nous n'avons pas utiliser de gestionnaire de temps précis. les temps annoncés sont estimés.
+
 ## 3.3 Outils de communication et de partage
+
+Discord
 
 ## 3.4 Outils de développement
 
 _[IDE, extensions, test, etc...]_
+
+Nous avons utilisés : VsCode, Bruno, Postman, Supabase
 
 ## 3.5 Autres outils
 
