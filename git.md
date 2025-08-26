@@ -12,3 +12,5 @@
 2. On crée une branche pour la fonctionnalité que l'on veut implanter ;
 
 3. Une fois que c'est suffisamment fonctionnel, on merge sur la branche dev et on la push sur GitHub.
+
+Nous avons aussi utilisé des outils comme git status tout au long du projet.
