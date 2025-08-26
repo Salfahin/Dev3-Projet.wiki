@@ -23,7 +23,6 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Etudiant 1
 
-
 ## Etudiant 2
 
 ## Etudiant 3
