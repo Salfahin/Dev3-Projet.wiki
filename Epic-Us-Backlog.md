@@ -35,10 +35,18 @@ L'administrateur gère le site. Il a accès a la totalité des fonctionnalités 
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+EPIC 1 : Comptes utilisateurs
+EPIC 2 : Ordinateurs
+EPIC 3 : Commande
+EPIC 4 : Accessibilité
+EPIC A : Migration de l'infrastructure
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utilisez pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+
+[Lien vers le Project](https://github.com/users/Salfahin/projects/3/views/7)
 
 Pour rappel, une US analysée comporte :
 
