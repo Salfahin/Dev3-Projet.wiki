@@ -46,16 +46,16 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 | Type de tâche  | Etudiant 1 | Etudiant 2 | Etudiant 3 | Etudiant 4 |
 | -------------- | ---------- | ---------- | ---------- | ---------- |
-| Formation      | xxh        |            |            |            |
-| Analyse US     | xxh        |            |            |            |
-| Réunion        | xxh        |            |            |            |
-| Backend        | xxh        |            |            |            |
-| Backend DB     | xxh        |            |            |            |
-| Backend API    | ...        | ...        |            |            |
-| Frontend       |            |            |            |            |
-| Rédaction wiki |            |            |            |            |
+| Formation      | 15  H     |            |            |            |
+| Analyse US     | 2   H     |            |            |            |
+| Réunion        | 10  H     |            |            |            |
+| Backend        | 20  H      |            |            |            |
+| Backend DB     | 2   H    |            |            |            |
+| Backend API    | 5   H    | ...        |            |            |
+| Frontend       | 15  H         |            |            |            |
+| Rédaction wiki | 2   H        |            |            |            |
 | ...            |            |            |            |            |
-| **Total**      | **xxxh**   | **xxxh**   |            |            |
+| **Total**      | **71H**   | **xxxh**   |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
