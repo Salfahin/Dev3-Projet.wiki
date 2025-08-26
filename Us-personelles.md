@@ -33,4 +33,5 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
-QUENTIN HENRARD : US03 Panier + gestion de commandes(https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109)
+QUENTIN HENRARD : [US03 Panier + gestion de commandes](https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109)
+JULIEN WILLEMS : [US13 - Soumission de produits](https://github.com/users/Salfahin/projects/3/views/7?pane=issue&itemId=119646781)
