@@ -19,6 +19,15 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
+Nous n'avons malheureusement pas su implémenter les utilisateurs dans la version du projet présentée lors de l'examen.
+Il était prévu qu'il y ai User et Admin
+Un user peut être connecté ou pas.
+Il devait donc y avoir :
+ - User sans compte
+ - user avec compte
+ - Administrateur
+
+
 # 2. EPICs
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
