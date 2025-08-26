@@ -27,6 +27,9 @@ Il devait donc y avoir :
  - user avec compte
  - Administrateur
 
+Le user sans compte aurait eu droit a tout le site, sauf l'ajout en base de donnée.
+Le user avec compte aurait eu droit a tout le site, ajout en base de donnée inclut. il aurait aussi eu accès a la partie "profile" du site.
+L'administrateur gère le site. Il a accès a la totalité des fonctionnalités et serait chargé de décider quels ajouts passent en DB ou non.
 
 # 2. EPICs
 
