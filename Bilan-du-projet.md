@@ -37,9 +37,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Bilan de l'organisation du groupe
 
+Groupe bien organisé, réunions plusieurs fois par semaine et bonne communication dans le groupe.
+
 ## Bilan de l'utilisation de Git
 
+Git a été utilisé afin de gérer tous les aspects du projet. Pull, push, merge, commit, status, etc...
+
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Le gestionnaire des tâches n'a pas été utiliser a son maximum mais nous l'avons utilisé afin de se repartir les taches et de définir ce qui restait a faire tout au long du projet. C'est un bon outils de subdivision des taches et de priorisation du travail.
 
 ## Temps consacré au projet
 
@@ -59,6 +65,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 | **Total**      | **71H**   | **xxxh**   |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
+
+Nous trouvons que les efforts ont étés répartis assez équitablement. Le temps demandé par le projet a été assez conséquent.
 
 # Bilans individuels
 
