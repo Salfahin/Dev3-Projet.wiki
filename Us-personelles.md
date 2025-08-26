@@ -32,3 +32,5 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+
+QUENTIN HENRARD : US03 Panier + gestion de commandes(https://github.com/users/Salfahin/projects/3?pane=issue&itemId=119646109)
