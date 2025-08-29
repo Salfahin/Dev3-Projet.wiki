@@ -33,3 +33,6 @@ La vidéo de présentation à remettre devra contenir dans l'ordre :
 6) Montrer ce que vous avez mis en place comme testing pour cette US
 
 # 1. Liens vers les vidéos personnelles
+[Quentin Henrard](https://ephec.sharepoint.com/sites/DevIII-Etudiants2025-L05-juin/_layouts/15/stream.aspx?id=%2Fsites%2FDevIII-Etudiants2025-L05-juin%2FDocuments%20partages%2FL05-juin%2FUs-Perso_QUENTIN-HENRARD%2Emkv&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E1148746b-2625-4f32-8c32-c33cb36371e5&isDarkMode=true)
+
+[Julien Willems](https://ephec.sharepoint.com/sites/DevIII-Etudiants2025-L05-juin/_layouts/15/stream.aspx?id=%2Fsites%2FDevIII-Etudiants2025-L05-juin%2FDocuments%20partages%2FL05-juin%2Fvideo_presentation_us_perso_julien_willems%2Emkv&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ec50f65a7-4bc1-4a25-b986-64fb88b1d9dd)
