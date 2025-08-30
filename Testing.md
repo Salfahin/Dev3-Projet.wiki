@@ -33,7 +33,7 @@ Pour chaque fonctionnalité du site, définir quelles sont les routes d'API qui 
 l'outil de test : Jest inclus dans CRA. Commande : "pnpm react-scripts test --watchAll=fallse"
 
 
-le nombre de test : 8 tests fait sur les pages basket et checkout
+le nombre de test : 10 tests fait sur les pages basket et checkout
 
 
 le code coverage : utilisation du code coverage inclus dans react via test -- --coverage. 
