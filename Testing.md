@@ -36,7 +36,11 @@ l'outil de test : Jest inclus dans CRA. Commande : "pnpm react-scripts test --wa
 le nombre de test : 8 tests fait sur les pages basket et checkout
 
 
-le code coverage
+le code coverage : utilisation du code coverage inclus dans react via test -- --coverage. 
+
+Commande utilisée : "pnpm test -- --coverage --watchAll=false"
+
+<img width="697" height="361" alt="image" src="https://github.com/user-attachments/assets/8fc58429-309f-411a-bc43-0c48264a53d2" />
 
 
 les tableaux input/output utilisés pour construire les tests : 
