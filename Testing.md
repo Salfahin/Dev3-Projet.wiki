@@ -32,21 +32,21 @@ Pour chaque fonctionnalité du site, définir quelles sont les routes d'API qui 
 > [A indiquer :
 > 
 > - l'outil de test
-> 
+> Jest inclus dans CRA. Commande : "pnpm react-scripts test --watchAll=fallse"
 > - le nombre de test, 
-> 
+> 8 tests fait sur les pages basket et checkout
 > - le code coverage
 > 
-> - la méthodologie pour le choix des valeurs d'input, 
-> 
 > - les tableaux input/output utilisés pour construire les tests 
-> 
-> - si possible la couverture des tests concernés.  
-> 
+> il s'agit de petits tableau de quelques valeurs utilisés pour tester les fonctionnalités (notamment panier). Ici ils doivent être forcer dans le localStorage au moment des test. On le clear en début de test et on utilise panierFake pour toutes fonctionnalités panier.
+
+<img width="697" height="97" alt="image" src="https://github.com/user-attachments/assets/975351b1-b805-40a8-be4b-28f76d6254d4" />
+
+ceci n'est qu'un exemple pour expliquer la logique
+
 > - Le lien vers le code des tests en question
 > 
-> - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
->   ]
+]
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
