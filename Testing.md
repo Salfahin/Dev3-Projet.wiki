@@ -29,24 +29,19 @@ Pour chaque fonctionnalité du site, définir quelles sont les routes d'API qui 
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-> [A indiquer :
-> 
-> - l'outil de test
-> Jest inclus dans CRA. Commande : "pnpm react-scripts test --watchAll=fallse"
-> - le nombre de test, 
-> 8 tests fait sur les pages basket et checkout
-> - le code coverage
-> 
-> - les tableaux input/output utilisés pour construire les tests 
-> il s'agit de petits tableau de quelques valeurs utilisés pour tester les fonctionnalités (notamment panier). Ici ils doivent être forcer dans le localStorage au moment des test. On le clear en début de test et on utilise panierFake pour toutes fonctionnalités panier.
+
+l'outil de test : Jest inclus dans CRA. Commande : "pnpm react-scripts test --watchAll=fallse"
+le nombre de test, 
+8 tests fait sur les pages basket et checkout
+le code coverage
+
+les tableaux input/output utilisés pour construire les tests 
+il s'agit de petits tableau de quelques valeurs utilisés pour tester les fonctionnalités (notamment panier). Ici ils doivent être forcer dans le localStorage au moment des test. On le clear en début de test et on utilise panierFake pour toutes fonctionnalités panier.
 
 <img width="697" height="97" alt="image" src="https://github.com/user-attachments/assets/975351b1-b805-40a8-be4b-28f76d6254d4" />
 
 ceci n'est qu'un exemple pour expliquer la logique
-
-> - Le lien vers le code des tests en question
-> 
-]
+- Le lien vers le code des tests en question
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
