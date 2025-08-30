@@ -52,7 +52,7 @@ il s'agit de petits tableau de quelques valeurs utilisés pour tester les foncti
 
 ceci n'est qu'un exemple pour expliquer la logique
 
-- [Le lien vers le code des tests en question](https://github.com/Salfahin/Dev3-Projet/tree/main/Frontend/src/__tests__)
+[Le lien vers le code des tests en question](https://github.com/Salfahin/Dev3-Projet/tree/main/Frontend/src/__tests__)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
