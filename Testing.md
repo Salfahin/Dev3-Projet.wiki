@@ -54,7 +54,7 @@ ceci n'est qu'un exemple pour expliquer la logique
 
 [Le lien vers le code des tests en question](https://github.com/Salfahin/Dev3-Projet/tree/main/Frontend/src/__tests__)
 
-[Le lien vers le code des mocks utilisés](https://github.com/Salfahin/Dev3-Projet/tree/main/Frontend/src/__mocks__)
+[Le lien vers le code des mocks utilisés](https://github.com/Salfahin/Dev3-Projet/tree/main/Frontend/src/__mocks__) et [ceci](https://github.com/Salfahin/Dev3-Projet/blob/main/Frontend/jest.setup.js)
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
